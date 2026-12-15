@@ -1,0 +1,9 @@
+*.xml
+*.bak
+*.tmp
+*.exe
+*.zip
+*.lnk
+.vs/
+*.png
+!preview.png
